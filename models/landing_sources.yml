@@ -1,0 +1,10 @@
+version: 2
+sources:
+  - name: landing
+    database: dbt_databricks
+    schema: landing
+    tables:
+      - name: orders
+      - name: products
+      - name: reviews
+      - name: users
